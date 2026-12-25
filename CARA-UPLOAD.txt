@@ -1,0 +1,20 @@
+PEMBETULAN IKON PENGURUSAN KELAS
+
+PENTING: Semua fail dalam ZIP ini perlu dimuat naik terus ke ROOT repository GitHub (bukan ke dalam folder icons).
+
+1. Buka https://github.com/muhibbahksr/kehadiran
+2. Tekan Add file > Upload files.
+3. Pilih 7 fail dalam ZIP ini:
+   index.html
+   manifest.json
+   service-worker.js
+   icon-192.png
+   icon-512.png
+   apple-touch-icon.png
+   favicon-32.png
+4. Seret semua fail ke ruangan upload.
+5. Tekan Commit changes.
+6. Tunggu GitHub Pages selesai deploy, kemudian buka:
+   https://muhibbahksr.github.io/kehadiran/
+
+Fail ini sengaja menggunakan ikon di ROOT kerana index.html dan manifest.json repository sedia ada merujuk kepada ./icon-512.png, ./icon-192.png dan sebagainya.
